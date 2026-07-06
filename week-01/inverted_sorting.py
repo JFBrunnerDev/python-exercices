@@ -1,6 +1,8 @@
 def name_sorting(rule):
     return sorted(rule, key=lambda x: (x["dept"], -x["salary"]))
 
+
+
 if __name__=="__main__":
     employees = [
     {"name": "Alice", "dept": "IT", "salary": 4500},
